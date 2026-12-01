@@ -1,4 +1,4 @@
-## 🌐 Ana Beatriz
+## 🤓 Ana Beatriz
 
 **`Desenvolvedora Back End`**
 
@@ -55,5 +55,5 @@ Olá! me chamo Ana Beatriz, tenho 20 anos e sou desenvolvedora back end. Atualme
 
 ### 📊 Estatísticas
 
-[![Anabiadev GitHub stats](https://github-stats-extended.vercel.app/api?username=Anabiadev&theme=tokyonight&include_all_commits=true)] (https://github.com/stats-organization/github-stats-extended)
+[![Anabiadev GitHub stats](https://github-stats-extended.vercel.app/api?username=Anabiadev&theme=tokyonight&include_all_commits=true)] 
 
