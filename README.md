@@ -1,8 +1,8 @@
 ## 🤓 Ana Beatriz
 
-**`Desenvolvedora Back End`**
+**`Desenvolvedora Front End`**
 
-Olá! me chamo Ana Beatriz, tenho 20 anos e sou desenvolvedora back end. Atualmente, focada em aprender novas tecnologias e aprimorar minhas habilidades na área. Tenho experiência com Python, JavaScript, SQL, HTML5 e CSS3.
+Olá! me chamo Ana Beatriz, tenho 20 anos e sou desenvolvedora front end. Atualmente, focada em aprender novas tecnologias e aprimorar minhas habilidades na área. Tenho experiência com Python, JavaScript, SQL, HTML5 e CSS3.
 
 ---
 
